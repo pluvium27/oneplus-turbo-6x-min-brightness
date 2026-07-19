@@ -1,0 +1,7 @@
+id=oneplus-turbo-6x-min-brightness
+version=1.0.0
+versionCode=1
+name=OnePlus Turbo 6X Minimum Brightness
+author=pluvium27 @ GitHub
+description=Enforces minimum screen brightness on OnePlus Turbo 6X to prevent black screen
+support=https://github.com/pluvium27/oneplus-turbo-6x-min-brightness/issues
